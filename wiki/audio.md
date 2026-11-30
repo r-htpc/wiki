@@ -780,15 +780,16 @@ To workaround this use a program to keep the audio connection active, such as:
 If you don't want to install software, on Windows you can try to force the D0 power state in the Registry:  
 - Run regedit.exe  
 - Navgiate to the following key in the tree and expand it: `Computer\HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Class\{4d36e96c-e325-11ce-bfc1-08002be10318}` 
-- Find your HDMI audio device in the sub-key list (0000, 0001, 0002, etc..). You can click on each one and look at the DriverDesc Name in the right pane to find the one you use; the DriverDesc should match your audio device's name in Device Manager's "Sound, Video, and Game Controllers" category. 
-- *TIP: Relevant 000x audio devices will have their own sub-key menu! Common ones are "Intel Display Audio", "Nvidia High Definition Audio..", "High Definition Audio.."* 
-- Expand your 000x device's sub-key 
+- Find your HDMI/SPDIF/DP audio device in the sub-key list (0000, 0001, 0002, etc..). You can click on each one and look at the DriverDesc Name in the right pane to find the one you use; the DriverDesc should match your audio device's name in Device Manager's "Sound, Video, and Game Controllers" category. Common ones are "Intel Display Audio", "Nvidia High Definition Audio..", "High Definition Audio.."
+- *TIP: Relevant 00xx audio device keys will have their own sub-key menu!* 
+- Expand your 00xx device's sub-key 
 - Click on the PowerSettings sub-key 
 - Find the IdlePowerState name in the right pane, check if the Data is NOT set to `00 00 00 00`. 
   - If so, double-click on the Name and change the Data to `00 00 00 00`. Click Ok. 
 - Find the PerformanceIdleTime and ConservationIdleTime names in the right pane. Check if the Data is NOT set to `00 00 00 00` or `ff ff ff ff`. 
   - If so, double-click on the Name and change the Data to `00 00 00 00`. Click Ok. 
-- Close the app. Reboot. Test. If the problem still occurs, change the PerformanceIdleTime and ConservationIdleTime data from `00 00 00 00` to `ff ff ff ff`. Reboot and test 
+- Close the app. Reboot. Test. If the problem still occurs, change the PerformanceIdleTime and ConservationIdleTime data from `00 00 00 00` to `ff ff ff ff`. Reboot and test
+- NOTE: Updating your GPU driver may reset these values forcing you to change them again!
 
 You can also reference [this post](https://www.reddit.com/r/htpc/comments/vn3iuy/fixing_the_delay_when_starting_audio_from_windows/) for user experiences. 
 
