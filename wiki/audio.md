@@ -1,11 +1,11 @@
 ---
 description: Information on the best ways to connect your HTPC to a sound system and/or display, configuring the software, along with information on audio concepts, formats and interfaces. (PCM 5.1 Gaming audio, DD/DTS/DTS-HD/TrueHD/Atmos/Bitstreaming)
-date: 2026-11-26 00:00:00 -0700
+date: 2026-11-30 00:00:00 -0700
 ---
 
 # Audio Setup Guide
 
-<div align="right"><em>Last updated on 2026-11-26</em></div><br>
+<div align="right"><em>Last updated on 2026-11-30</em></div><br>
 
 ## Technologies
 
@@ -771,10 +771,24 @@ The following things may fix and/or help you identify your problem:
 
 ### When I play my content, why does the audio start playing with a delay?
 
-You could be encountering a "feature" that causes a digital audio connection (SPDIF or HDMI) to go to sleep, [into a power saving D3 state](https://www.intel.com/content/dam/www/public/us/en/documents/product-specifications/high-definition-audio-specification.pdf), when audio stops playing for a period of time. It takes some time for the connection to come back to an active D0 power state, causing the delay. To workaround this use a program to keep the connection active, such as:
+You could be encountering a "feature" that causes a digital audio connection (SPDIF or HDMI) to go to sleep, [into a power saving D3 state](https://www.intel.com/content/dam/www/public/us/en/documents/product-specifications/high-definition-audio-specification.pdf), when audio stops playing for a period of time. It takes some time for the connection to come back to an active D0 power state, causing the delay.  
+To workaround this use a program to keep the audio connection active, such as:
  - Windows: [Sound Keeper](https://github.com/vrubleg/soundkeeper), [HTPC AVR Sync](https://github.com/nunocordeiro/HTPC-AVR-sync), or [SPDIF KA](https://github.com/handruin/spdif-ka)
  - Linux: [This method](https://destinmoulton.com/notes/howto/linux-usb-audio-keep-alive-service/) which will play inaudible audio over the connection at all times and is more universal, [this method](https://wiki.scanframe.com/en/Configuration/Linux/audio-suspend-disable) if you're using Alsa/Wireplumber, or [this method](https://wiki.archlinux.org/title/PulseAudio/Troubleshooting#Pops_when_starting_and_stopping_playback) if you're using Pulseaudio.
  - Player: mpv (standalone/IINA/Plex): mpv.conf: audio-wait-open=1, audio-buffer=0.4, audio-stream-silence=yes
+
+If you don't want to install software, on Windows you can try to force the D0 power state in the Registry:  
+- Run regedit.exe  
+- Navgiate to the following key in the tree and expand it: HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Class\{4d36e96c-e325-11ce-bfc1-08002be10318} 
+- Find your HDMI audio device in the sub-key list (0000, 0001, 0002, etc..). You can click on each one and look at the DriverDesc Name in the right pane to find the one you use; the DriverDesc should match your audio device's name in Device Manager's "Sound, Video, and Game Controllers" category. 
+- *TIP: Relevant 000x audio devices will have their own sub-key menu! Common ones are "Intel Display Audio", "Nvidia High Definition Audio..", "High Definition Audio.."* 
+- Expand your 000x device's sub-key 
+- Click on the PowerSettings sub-key 
+- Find the IdlePowerState name in the right pane, check if the Data is NOT set to 00 00 00 00. 
+  - If so, double-click on the Name and change the Data to 00 00 00 00. Click Ok. 
+- Find the PerformanceIdleTime and ConservationIdleTime names in the right pane. Check if the Data is NOT set to 00 00 00 00 or ff ff ff ff. 
+  - If so, double-click on the Name and change the Data to 00 00 00 00. Click Ok. 
+- Close the app. Reboot. Test. If the problem still occurs, change the PerformanceIdleTime and ConservationIdleTime data from 00 00 00 00 to ff ff ff ff. Reboot and test 
 
 You can also reference [this post](https://www.reddit.com/r/htpc/comments/vn3iuy/fixing_the_delay_when_starting_audio_from_windows/) for user experiences. 
 
