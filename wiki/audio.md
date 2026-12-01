@@ -1,11 +1,11 @@
 ---
 description: Information on the best ways to connect your HTPC to a sound system and/or display, configuring the software, along with information on audio concepts, formats and interfaces. (PCM 5.1 Gaming audio, DD/DTS/DTS-HD/TrueHD/Atmos/Bitstreaming)
-date: 2026-11-30 00:00:00 -0700
+date: 2026-12-01 00:00:00 -0700
 ---
 
 # Audio Setup Guide
 
-<div align="right"><em>Last updated on 2026-11-30</em></div><br>
+<div align="right"><em>Last updated on 2026-12-01</em></div><br>
 
 ## Technologies
 
@@ -1128,13 +1128,15 @@ Dolby Atmos (DD+/Lossy): [5.1.2 trailer](https://download.dolby.com/us/en/test-t
 
 [DTS:X 7.1.4 Channel Call-out](https://drive.google.com/uc?export=download&id=15cynNiLCt5yvr3E1uavYSEoOU2UDWmO4)  
 
-[LPCM 5.1](https://drive.google.com/uc?export=download&id=1APNKSXD74wjPCnXUn5miwXZPOGEA_Mpz) / [LPCM 7.1](https://drive.google.com/uc?export=download&id=1Kft-NcU5WEOJQpU4hRH0jbNm_FeIvklT) - 24-bit 48Khz, [LPCM 5.1](https://drive.google.com/uc?export=download&id=1N1Q9DZsVTutOMkMHpuoG69KwJXFCpO6o) - 16-bit 44.1Khz  
+[LPCM 5.1](https://drive.google.com/uc?export=download&id=1APNKSXD74wjPCnXUn5miwXZPOGEA_Mpz) / [LPCM 7.1](https://drive.google.com/uc?export=download&id=1Kft-NcU5WEOJQpU4hRH0jbNm_FeIvklT) - 24-bit 48Khz, [LPCM 5.1 Callout + BLITS + EBU Ident](https://drive.google.com/uc?export=download&id=1N1Q9DZsVTutOMkMHpuoG69KwJXFCpO6o) - 16-bit 44.1Khz  
 
 [HE-AAC 5.1](https://drive.google.com/uc?export=download&id=1jjPxLQpCj6Oa9pgbdkIEW7L_L3ypFVTx) / [HE-AAC 7.1](https://drive.google.com/uc?export=download&id=1O5hxGRjvKbZ0aLHepPkSjLTDR7BcLBWx) / [AAC-LC 5.1](https://drive.google.com/uc?export=download&id=1GYu5afIS_vh_sbAI8LQBqc13YzXd5Foy)  
 
 [FLAC 4.0/5.0/5.1/7.1](https://drive.google.com/uc?export=download&id=1xh805x_7tw9Zo9Bcq1U5j4Lz88k5eEUD)  
 
 Audio Sync Tests: [1080p/H264/60fps/AAC](https://drive.google.com/uc?export=download&id=18yl9Kk-ciweGBhkbUTr8aypc_PEXcr5n), [1080p/HEVC/23.98fps/PCM](https://drive.google.com/uc?export=download&id=1SSxzFXO7OfN4CVxrPTr_Er9CCD1uixFc), [1080p/HEVC/24fps/PCM](https://drive.google.com/uc?export=download&id=1rijuG0QrRsnRnLfrXqI741BtbOrD0Hu7), [1080p/HEVC/29.97fps/PCM](https://drive.google.com/uc?export=download&id=1M3DjDtwtpTckWze1crDcBa57hlLlUKtO)  
+
+LFE/SBR Tests: [SpeakerEject's LFE (50Hz)](https://speakereject.com/surround-sound-test/#lfe-bass-management-test) / [Fraunhofer's LFE (63Hz) + SBR (6/8/10/12 kHz)](https://www2.iis.fraunhofer.de/AAC/multichannel.html) (web)
 
 <!-- Section -->
 
