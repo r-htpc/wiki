@@ -196,7 +196,6 @@ Simple, HDR passthrough, tonemapping and decent upscaling.
   * *MPC-BE app*  
     * Play a [test HDR video](/wiki/hdr#hdr-tests) and press Ctrl+J to show stats. If "Times" stats are >= 33ms for 30fps, you're doing too much processing (like upscaling/tonemapping). If "Frames" shows significant skipped frames, your GPU isn't powerful enough. [If the colors in your video are washed out](https://i.imgur.com/AD6lOIS.jpg), either you don't have proper hardware support for HDR, aren't using HDMI 2.x ports, or don't have TV deep color configured.  
 
-<a id="appendix-mpc"></a>
 ### **MPC-HC/MPC-BE + madVR**
 
 Advanced, more powerful dynamic tonemapping, high-end upscaling and processing than using MPC Video Renderer, but more complicated.  
@@ -779,6 +778,7 @@ Nvidia GTX >= 1070/RTX 2060/3050 8GB|Jinc|NGU Sharp Luma High|SSIM 1D+LL+AR|NGU 
 AMD RX 56xx - 66xx|Jinc|NGU Standard Luma High|SSIM 1D+LL+AR|NGU Standard Low|Error Diff. #2
 AMD RX >= 67xx|Jinc|NGU Sharp Luma High|SSIM 1D+LL+AR|NGU Standard Low|Error Diff. #2
 
+<a id="appendix-mpc"></a>
 ### Alternate MPC-HC/MPC-BE + madVR Install Method
 
 * *Requirements:*  
