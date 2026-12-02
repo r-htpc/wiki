@@ -1,11 +1,11 @@
 ---
 description: Information on how to configure, calibrate, and explanation of VIDEO between your HTPC and Display
-date: 2026-11-02 00:00:00 -0700
+date: 2026-12-02 00:00:00 -0700
 ---
 
 # Video Setup Guide
 
-<div align="right"><em>Last updated on 2026-11-02</em></div><br>
+<div align="right"><em>Last updated on 2026-12-02</em></div><br>
 
 <!-- Section -->
 
@@ -569,12 +569,13 @@ If you must have disc menus, which is presumably the reason you want disc playba
       - Click the disc backup icon in the Toolbar. This will create an unencrypted folder structure. Specify the output path for it
       - Use [ImgBurn](https://www.imgburn.com/index.php?act=download) to create an ISO file from the unencrypted folder
  5. Play the ISO with a compatible player; these are:
-    - Kodi (w/[Java 8](https://www.oracle.com/java/technologies/javase/javase8u211-later-archive-downloads.html)/[OpenJDK 12](https://download.java.net/java/GA/jdk12.0.2/e482c34c86bd4bf8b56c0b35558996b9/10/GPL/openjdk-12.0.2_windows-x64_bin.zip) for Blu-Ray menus)
-    - VLC (w/[Java 8](https://www.oracle.com/java/technologies/javase/javase8u211-later-archive-downloads.html)/[OpenJDK 12](https://download.java.net/java/GA/jdk12.0.2/e482c34c86bd4bf8b56c0b35558996b9/10/GPL/openjdk-12.0.2_windows-x64_bin.zip) for Blu-Ray menus)
+    - Kodi (w/[Java 8](https://www.oracle.com/java/technologies/javase/javase8u211-later-archive-downloads.html)/[OpenJDK 12](https://download.java.net/java/GA/jdk12.0.2/e482c34c86bd4bf8b56c0b35558996b9/10/GPL/openjdk-12.0.2_windows-x64_bin.zip) for BD-J menus)
+    - VLC (w/[Java 8](https://www.oracle.com/java/technologies/javase/javase8u211-later-archive-downloads.html)/[OpenJDK 12](https://download.java.net/java/GA/jdk12.0.2/e482c34c86bd4bf8b56c0b35558996b9/10/GPL/openjdk-12.0.2_windows-x64_bin.zip) for BD-J menus)
+    - MPV 0.42+ (w/[disc device](https://mpv.io/manual/stable/#disc-devices) config, and optionally Java dependencies for BD-J menus)
     - MPC-HC/MPC-BE
     - JRiver
     - NOTE: If you have problems opening the ISO with a player, mount the ISO with [CloneDrive](https://www.majorgeeks.com/files/details/virtual_clonedrive.html) first and open the folder structure
-    - NOTE: If you have problems with Java being found by a media player for Blu-Ray menus, make sure the Java and the Media Player installs are both 64-bit
+    - NOTE: Some Blu-Ray menus (BD-J) require Java to work! If you have problems with Java being found by a media player for these menus, make sure the Java and the Media Player installs are both 64-bit
 
 If you must have physical disc playback:
  1. DVD: Kodi/MPC-BE/VLC, [Microsoft DVD player](http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/db1d271e-866f-4943-8e8d-1649d5ca704c?P1=1748382587&P2=404&P3=2&P4=UlZBtHy0ecYSgnXfX0cfyXNxHLRdfTawYFSnFTLz7j%2f9ZOmLEmG5UlZaMH%2bTYqhSbd0hdCcG1wqTks6dGB9gbg%3d%3d), [Xreveal](https://www.xreveal.com/) + VUK keydb.cfg + Media player above
