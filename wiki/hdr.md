@@ -196,6 +196,7 @@ Simple, HDR passthrough, tonemapping and decent upscaling.
   * *MPC-BE app*  
     * Play a [test HDR video](/wiki/hdr#hdr-tests) and press Ctrl+J to show stats. If "Times" stats are >= 33ms for 30fps, you're doing too much processing (like upscaling/tonemapping). If "Frames" shows significant skipped frames, your GPU isn't powerful enough. [If the colors in your video are washed out](https://i.imgur.com/AD6lOIS.jpg), either you don't have proper hardware support for HDR, aren't using HDMI 2.x ports, or don't have TV deep color configured.  
 
+<a id="appendix-mpc"></a>
 ### **MPC-HC/MPC-BE + madVR**
 
 Advanced, more powerful dynamic tonemapping, high-end upscaling and processing than using MPC Video Renderer, but more complicated.  
@@ -257,7 +258,7 @@ Advanced, more powerful dynamic tonemapping, high-end upscaling and processing t
 -->
 
 * *Requirements:*
-  * *If you don't want to use the K-lite Codec Pack way to install, see the [Appendix](/wiki/hdr#appendix) section for the minimal MPC-HC/BE and madVR software config* 
+  * *If you don't want to use the K-lite Codec Pack way to install, see the [Appendix](/wiki/hdr#appendix-mpc) section for the minimal MPC-HC/BE and madVR software config* 
   * MPC-HC: Install K-Lite Codec Pack FULL: ([download](https://www.codecguide.com/download_k-lite_codec_pack_full.htm))  
     * Install options: Mode: Normal, Player: MPC-HC, Components: Essentials, Defaults for everything else
   * MPC-BE: Install MPC-BE: ([download](https://github.com/Aleksoid1978/MPC-BE/releases)), then Install K-Lite Codec Pack FULL: ([download](https://www.codecguide.com/download_k-lite_codec_pack_full.htm))  
