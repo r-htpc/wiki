@@ -1,11 +1,11 @@
 ---
 description: Information on the best ways to connect your HTPC to a sound system and/or display, configuring the software, along with information on audio concepts, formats and interfaces. (PCM 5.1 Gaming audio, DD/DTS/DTS-HD/TrueHD/Atmos/Bitstreaming)
-date: 2026-12-01 00:00:00 -0700
+date: 2026-12-03 00:00:00 -0700
 ---
 
 # Audio Setup Guide
 
-<div align="right"><em>Last updated on 2026-12-01</em></div><br>
+<div align="right"><em>Last updated on 2026-12-03</em></div><br>
 
 ## Technologies
 
@@ -751,10 +751,10 @@ The following things may fix and/or help you identify your problem:
 2. It could also indicate (if it's specifically a PC) that you're running into a problem called DPC latency. This happens most prominently on older PCs where USB is in heavy use, like with storage devices or wi-fi adapters. This causes interruptions in the audio stream. You can run a [DPS Latency checker](https://www.resplendence.com/latencymon) program to see if this is happening to you.  
 3. If you're using Bluetooth for your audio (such as a Bluetooth speaker or headphones), this is likely to happen, as Bluetooth has a fairly large delay in transit. The AptX LL protocol (on supported Bluetooth devices) tries to alleviate this in Bluetooth, but results are still less than optimal. Don't use Bluetooth audio when watching video content, where at all possible.  
 4. If you're using a different path for your audio (like a HDMI connection to your TV and a separate HDMI connection to your sound system), you may see less of a delay if you use a lower resolution or refresh rate on the connection to your sound system. You should only need 720p@30hz.  
-5. You may be doing too much audio processing on your HTPC. Disable any, or use less, audio enhancements, or use bitstreaming if you're currently letting the HTPC do the decoding.
+5. You may be doing too much audio processing on your HTPC. Disable any, or use less, audio enhancements on your audio device in the sound control panel, or use bitstreaming if you're currently letting the HTPC do audio decoding.
 6. You may be re-encoding audio on your HTPC with something like APO Driver. Use lower-latency DTS Connect/Interactive instead of DD for the re-encoding format, where supported. Remove Local FX APO lines in FX Configurator, else investigate other HW scenarios that don't involve re-encoding, earc extraction/#3/#4/#5 with DDL sound card.  
 7. You may be doing too much audio processing on your sound system. Disable any, or use less, audio enhancements on it, such as using Pure Direct sound mode on your AVR, if it's supported.  
-8. If on Windows, you may be using a Power Plan that is lowering system performance on various devices. Create a High Performance power plan and re-test.
+8. If on Windows, you may be using a Power Plan that is lowering system performance on various devices. Create a High Performance power plan and re-test. You should also disable Power Management on your audio device in Device Manager, if available.  
 9. You are using Dolby Access to send Dolby Atmos (e.g. Gaming) audio through a display to your sound system. This can cause a noticable delay. Make sure you set up your display to pass-through the audio correctly and don't use the Auto/PCM setting values. Alternatively, connect your HTPC to your sound system first, separate your audio and video paths with multiple connections, or use an audio extractor/splitter between the HTPC and display/sound system. See setup scenarios above. If none of that works, see the [Gaming section](/wiki/audio#how-do-i-configure-my-htpc-to-output-sound-for-games-to-my-sound-system) below for more options.
 10. If all else fails, see below for common solutions.
 
