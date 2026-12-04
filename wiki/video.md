@@ -592,7 +592,7 @@ See our [Optical Drive](/wiki/components#optical-drives) section of the Hardware
 ### Why won't my video signal remain stable/on?
 ### Why doesn't my video signal go up to the stated resolution/refresh rate?
 
-1. You may be using a bad, poor quality, or inadequately speced HDMI cable/adapter. Use a [better one](/wiki/components#video-cablesadapters). Don't use an adapter if not required.
+1. You may be using a defective, poor quality, non-certified, or inadequately speced HDMI cable/adapter. Test at lower resolutionss/refresh rates. If your problem goes away, get a [better, certified cable](/wiki/components#video-cablesadapters). Don't use an adapter if not required; this will make things worse.
 2. Your total HDMI cable length may be too long for the resolution/refresh you want to use. Use [shorter cables or cables designed for long runs](/wiki/components#video-cablesadapters)
 3. If for 4k: Your Display's HDMI port may not be set to the proper signal format. You should set it to *UHD Deep Color/Input Signal Plus/Enhanced* on the Display (setting name dependent on TV mfgr). If a Sound System is in-between your HTPC and TV, you should set your Sound System's HDMI port to a HDMI Format/4k Signal Format of *Enhanced*, where available.
 4. Your Display and/or GPU is not supporting the full HDMI version spec or the resolution/refresh rate combination you're asking for. Read the manuals/specs for your display/sound system/gpu to find out what is supported. Follow our [setup](/wiki/video#setup-for-color-reproduction) steps. 
