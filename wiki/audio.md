@@ -1,11 +1,11 @@
 ---
 description: Information on the best ways to connect your HTPC to a sound system and/or display, configuring the software, along with information on audio concepts, formats and interfaces. (PCM 5.1 Gaming audio, DD/DTS/DTS-HD/TrueHD/Atmos/Bitstreaming)
-date: 2026-12-03 00:00:00 -0700
+date: 2026-12-05 00:00:00 -0700
 ---
 
 # Audio Setup Guide
 
-<div align="right"><em>Last updated on 2026-12-03</em></div><br>
+<div align="right"><em>Last updated on 2026-12-05</em></div><br>
 
 ## Technologies
 
@@ -1087,9 +1087,9 @@ $800 : Polk Magnifi MAX AX SR soundbar
 *- 3 HDMI 2.0 input, 1 HDMI 2.1 output (4k@60Hz), 7.1.2, 4K HDR10/Vision, Dolby TrueHD Atmos/DTS:X lossless sound, eARC*  
 
 4. If you have unlimited space and a $600/$1000/$2000 budget:  
-$600: $300 Yamaha [RX-V385](https://www.google.com/search?q=rx+v385+receiver) receiver, $300 speakers/sub - Dayton Audio ([B40x4](https://www.parts-express.com/Dayton-Audio-Classic-B40-Bookshelf-Speaker-Pair-Black-300-250?quantity=2) FL/FR/SL/SR + [C40x1](https://www.parts-express.com/Dayton-Audio-Classic-C40-Center-Channel-Speaker-Pair-Black-300-252?quantity=1) C) + Dayton Audio SUB-800/Used Polk PSW108 SUB <!-- [Dayton Audio B652 5.1 bundle](https://www.parts-express.com/B652-5.1-Home-Theater-Surround-Sound-Speaker-System-with-10-300-689?quantity=1) -->  
+$600: $300 Yamaha [RX-V385](https://www.google.com/search?q=rx+v385+receiver) receiver, $300 speakers/sub - Dayton Audio ([B40x4](https://www.parts-express.com/Dayton-Audio-Classic-B40-Bookshelf-Speaker-Pair-Black-300-250?quantity=2) FL/FR/SL/SR + [C40x1](https://www.parts-express.com/Dayton-Audio-Classic-C40-Center-Channel-Speaker-Pair-Black-300-252?quantity=1) C) + Dayton Audio SUB-800/Used Polk PSW108 SUB  <!-- [Dayton Audio B652 5.1 bundle](https://www.parts-express.com/B652-5.1-Home-Theater-Surround-Sound-Speaker-System-with-10-300-689?quantity=1) -->  
 *- HDMI 2.0, 5.1 channels, TrueHD/DTS-HD MA lossless sound, eARC*  
-$1000: $550 Denon [S760H](https://www.denon.com/en-us/product/av-receivers/avr-s760h) receiver, $500 speakers/sub - Neumi (BS5x4 FL/FR/SL/SR + CS5x1 C) + Dayton Sub-1000 <!-- [Dayton Audio MK442T 5.1 bundle](https://www.parts-express.com/Dayton-Audio-MK442T-5.1-Home-Theater-Bundle-10-Powered-Subwoofer-300-705) -->  
+$1000: $550 Denon [S760H](https://www.denon.com/en-us/product/av-receivers/avr-s760h) receiver, $500 speakers/sub - Neumi (BS5x4 FL/FR/SL/SR + CS5x1 C) + Dayton Sub-1000 SUB. *(ALT: Spend a little more: Polk XT15/XT20x4 FL/FR/SL/SR + XT30x1 C + Polk PSW10/RSL Speedwoofer 10E SUB)* <!-- [Dayton Audio MK442T 5.1 bundle](https://www.parts-express.com/Dayton-Audio-MK442T-5.1-Home-Theater-Bundle-10-Powered-Subwoofer-300-705) -->  
 $2000: $550 Denon [S760H](https://www.denon.com/en-us/product/av-receivers/avr-s760h) receiver, $1450 5.1 speakers/sub - [Kef Q150](https://international.kef.com/products/q150-bookshelf-speaker?variant=18646999302217) (2-pair) (FL/FR/SL/SR) $600 + [Kef Q150](https://international.kef.com/products/q150-bookshelf-speaker?variant=18646999302217) (C) $250 + [HSU VTF-2 MK5](https://hsuresearch.com/products/vtf-2-mk5-subwoofer) (S) $650  
 *- HDMI 2.1, 5.1.2/7.2 channels, Dolby Atmos/DTS:X lossless sound, eARC*  
 
