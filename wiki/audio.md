@@ -1,11 +1,11 @@
 ---
 description: Information on the best ways to connect your HTPC to a sound system and/or display, configuring the software, along with information on audio concepts, formats and interfaces. (PCM 5.1 Gaming audio, DD/DTS/DTS-HD/TrueHD/Atmos/Bitstreaming)
-date: 2026-12-05 00:00:00 -0700
+date: 2026-12-06 00:00:00 -0700
 ---
 
 # Audio Setup Guide
 
-<div align="right"><em>Last updated on 2026-12-05</em></div><br>
+<div align="right"><em>Last updated on 2026-12-06</em></div><br>
 
 ## Technologies
 
@@ -678,7 +678,8 @@ Way #3
 ### How do I get Netflix 5.1 surround sound working on a sound system without bitstreaming support?
 
 If you can't bitstream Netflix Dolby Digital+ over a single, fully HDMI compatible chain, but you have an analog pcie/usb sound card or multi-HDMI setup, you can work-around the limitation.  
-This workaround only works if your Windows sound device shows as supporting 5.1/7.1 Surround in the sound device configuration/speaker setup. It is not clear how long this workaround keeps effect. It may revert back to Stereo after closing the Netflix app/site or after a OS reboot.  
+This workaround only works if your Windows sound device shows as supporting 5.1/7.1 Surround in the sound device configuration/speaker setup. It MAY work over optical coming out of your TV to your Sound System if your TV supports downmixing DD+ to DD, but that's outside the scope of our expertise.  
+It is not clear how long the following workaround keeps effect. It may revert back to Stereo after closing the Netflix app/site or after a OS reboot.  
 
 1. Download and install the Dolby Access app from the Microsoft Store
 2. Set your preferred sound device's configuration/speaker setup/spatial sound to "Dolby Atmos for Headphones"
