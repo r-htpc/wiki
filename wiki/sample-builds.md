@@ -1,12 +1,12 @@
 ---
 description: Information on pre-builts and DiY builds to help you get started with a HTPC, media server, NAS, gaming or specialized setup
 keywords: [htpc build, diy htpc, mini pc, pre-builts, media server, emulation, madvr, hdr, all-in-one]
-date: 2026-11-26 13:00:00 -0700
+date: 2026-12-11 13:00:00 -0700
 ---
 
 # HTPC Builds - Pre-Built / DiY
 
-<div align="right"><em>Last updated on 2026-11-26</em></div><br>
+<div align="right"><em>Last updated on 2026-12-11</em></div><br>
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!--
@@ -896,7 +896,7 @@ TOTAL			|															|	**@$280**	|			|
 
 This is a straight up gaming build for 1080p with High settings, averaging about 80+ fps which is good for a 120 Hz TV.  
 Use Windows w/PlayNite or Bazzite for your OS. Use a [8bitdo Ultimate 2c](https://www.amazon.com/dp/B0DB4LXDP7) controller w/[Controller Companion](https://store.steampowered.com/app/367670/Controller_Companion/)  
-If you want a low profile case or support longer gpus, look at the ALT: "ML-07" config in the notes which could be a Silverstone ML-07/08, RVZ or Fractal Ridge case instead, depending on price/availability in your region.  
+If you want a low profile case or support longer gpus, look at the ALT: "ML-07" config in the notes which could be a Silverstone ML-07/08, RVZ or Fractal Ridge case instead, depending on price/availability in your region. If you can't find an affordable ITX motherboard, look at MicroATX with a Silverstone GD case  
 
 PART			|BRAND/MODEL			|	PRICE	|	VENDOR	|	NOTES
 :--|:--|:--|:--|:--
@@ -917,7 +917,7 @@ TOTAL	|						|	**$1025**	|
 
 This is a straight up gaming build for 1440p with High settings, averaging about 80+ fps which is good for a 120 Hz TV.  
 Use Windows w/PlayNite or Bazzite for your OS. Use a [8bitdo Ultimate 2c](https://www.amazon.com/dp/B0DB4LXDP7) controller w/[Controller Companion](https://store.steampowered.com/app/367670/Controller_Companion/)  
-The ML-07 is a low profile case, so it's good for a media cabinet. It could also be a Silverstone ML-08, RVZ or Fractal Ridge case instead, depending on price/availability in your region.  
+The ML-07 is a low profile case, so it's good for a media cabinet. It could also be a Silverstone ML-08, RVZ or Fractal Ridge case instead, depending on price/availability in your region. If you can't find an affordable ITX motherboard, look at MicroATX with a Silverstone GD case.  
 If you can handle more height or want to beef up the performance, look at the ALT: notes.  
 If you want to save money, either use 1x16GB mem w/X3D CPU or switch to a CPU/mobo with cheaper DDR4 memory, e.g [Intel 12/13th/14th, >= i5-12600KF](https://pcpartpicker.com/products/cpu/#F=98,101,102&sort=price&s=12,13,61) 
 
