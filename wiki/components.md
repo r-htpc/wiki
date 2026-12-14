@@ -1,12 +1,12 @@
 ---
 description: Information on components you should consider for a HTPC build. Cases/CPUs/GPUs/Motherboards/Memory/Storage/PSUs/Cooling, Video Cables/Adapters, Remotes, Keyboards
 keywords: [htpc, htpc components, htpc remote, htpc keyboard, htpc case, htpc cpu, htpc gpu, htpc odd, htpc hdmi]
-date: 2026-11-17 00:00:00 -0700
+date: 2026-12-14 00:00:00 -0700
 ---
 
 # Hardware Components Guide
 
-<div align="right"><em>Last updated on 2026-11-17</em></div><br>
+<div align="right"><em>Last updated on 2026-12-14</em></div><br>
 
 <meta name="description" content="Information on hardware components to use in your HTPC. Cases, CPUs, GPUs, Motherboards, Memory, Storage, HDMI Video cables/adapters, Optical drives, etc..">
 
@@ -534,6 +534,7 @@ WeChip G20S Pro/Plus		|	$20	|	RF/BT		|	YES	|	YES | AAA	|	Remote and Air Mouse
 [MX3 Kodi Remapper](https://www.mediafire.com/download/gr77i62xp8q27j1/MX3-M_Remote_FiX-v3.0_(Universal).zip) 		|	Free	|	NA	|NA	|	NA	|	NA	| Software/scripts for MX3 remote to disable mouse map Ok/Mouse buttons to Enter/Backspace in Kodi
 [8bitdo Ultimate 2C](https://www.amazon.com/dp/B0DB4LXDP7?th=1) 		|	$30	|	RF/BT/USB		|	YES	|	YES | Int	|	Xbox-type gamepad. [specs](https://www.8bitdo.com/ultimate-2c-wireless-controller/)
 [Controller Companion](https://store.steampowered.com/app/367670/Controller_Companion/)	|	$2.99	|	NA		|	NA	| YES |	NA	|	Software to use Xbox/XInput controllers as keyboard/mouse/remote
+[AntiMicroX](https://github.com/antimicrox/antimicrox)	|	Free	|	NA		|	NA	| YES |	NA	|	Software to use Xbox/XInput/PS/Logitech F controllers as keyboard/mouse/remote
 [DS4Windows](https://ds4-windows.com/)	|	Free	|	NA		|	NA  | YES	|	NA	|	Software to use PS (DS3/DS4/DS5) controllers as mouse/remote
 [JoyXOff](https://joyxoff.com/en/)	|	Free	|	NA		|	NA | YES	|	NA	|	Software to use Xbox/XInput controllers as keyboard/mouse/remote
 
