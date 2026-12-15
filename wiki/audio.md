@@ -1118,7 +1118,7 @@ These files must be downloaded for the media player(s) you are testing against. 
 
 Dolby Atmos (TrueHD/Lossless): [7.1 trailer](https://www.demolandia.net/downloads.html?id=47981918)  / [5.1.2 test tones](https://drive.google.com/uc?export=download&id=1xChUW5pjmDJeUEpZQDzJCmPCIY3e0-zj) / [7.1.2 test tones](https://drive.google.com/uc?export=download&id=1hXu8JrXOyoqhJGQsfLaX0R8-MhWqt9k-)  
 
-Dolby Atmos (DD+/Lossy): [5.1.2 trailer](https://download.dolby.com/us/en/test-tones/dolby-atmos-trailer_amaze_1080.mp4) / [5.1.2 test tones](https://www.heimkino-atmos.de/wp-content/uploads/2021/06/dolby-test-tones_5_1_2.mp4) / [5.1.4 test tones](https://www.heimkino-atmos.de/wp-content/uploads/2021/06/dolby-test-tones_5_1_4.mp4) / [7.1.2 test tones](https://www.heimkino-atmos.de/wp-content/uploads/2021/06/dolby-test-tones_7_1_2.mp4) / [7.1.4 test tones](https://www.heimkino-atmos.de/wp-content/uploads/2021/06/dolby-test-tones_7_1_4.mp4)  
+Dolby Atmos (DD+/Lossy): [5.1.2 trailer](https://cdn.heimkino-atmos.de/wp-content/uploads/2021/06/dolby-atmos_amaze.mp4) / [5.1.2 test tones](https://www.heimkino-atmos.de/wp-content/uploads/2021/06/dolby-test-tones_5_1_2.mp4) / [5.1.4 test tones](https://www.heimkino-atmos.de/wp-content/uploads/2021/06/dolby-test-tones_5_1_4.mp4) / [7.1.2 test tones](https://www.heimkino-atmos.de/wp-content/uploads/2021/06/dolby-test-tones_7_1_2.mp4) / [7.1.4 test tones](https://www.heimkino-atmos.de/wp-content/uploads/2021/06/dolby-test-tones_7_1_4.mp4)  
 
 [DTS 5.1 Channel Call-out (44.1)](https://drive.google.com/uc?export=download&id=1MGToTa_UfMTIHzdrISzJknifOuGvIVex
 ) / [5.1 Channel Call-out (48)](https://drive.google.com/uc?export=download&id=1P4I0KHQ49tVYUKAZ8KSy4S7jIPorlXC0)  
