@@ -1,11 +1,11 @@
 ---
 description: Information on the best ways to connect your HTPC to a sound system and/or display, configuring the software, along with information on audio concepts, formats and interfaces. (PCM 5.1 Gaming audio, DD/DTS/DTS-HD/TrueHD/Atmos/Bitstreaming)
-date: 2026-12-06 00:00:00 -0700
+date: 2026-12-14 00:00:00 -0700
 ---
 
 # Audio Setup Guide
 
-<div align="right"><em>Last updated on 2026-12-06</em></div><br>
+<div align="right"><em>Last updated on 2026-12-14</em></div><br>
 
 ## Technologies
 
@@ -1116,7 +1116,7 @@ These files must be downloaded for the media player(s) you are testing against. 
 
 [Dolby TrueHD 5.1](https://drive.google.com/uc?export=download&id=1NxAzXbQLpasCYFbquKFzSP4Jk4t82ops) / [Dolby TrueHD 7.1](https://drive.google.com/uc?export=download&id=1YPtCOaiIQwWkJFoyF6DAoJeqMKrIutlX) / [Dolby TrueHD 7.1 Channel Call-out](https://drive.google.com/uc?export=download&id=1RwJxv5ifkE8VnKpQGxbzKmWoUJwxzHE_)  
 
-Dolby Atmos (TrueHD/Lossless): [7.1 trailer](https://www.demolandia.net/downloads.html?id=47981918)  / [5.1.2 test tones](https://drive.google.com/uc?export=download&id=1xChUW5pjmDJeUEpZQDzJCmPCIY3e0-zj) / [7.1.2 test tones](https://drive.google.com/uc?export=download&id=1hXu8JrXOyoqhJGQsfLaX0R8-MhWqt9k-)  
+Dolby Atmos (TrueHD/Lossless): [5.1.2 trailer](https://drive.google.com/file/d/1sXTQ6X2kiUMsOytzMNiFwKICHWnYL5b2/view?usp=drive_link)  / [5.1.2 test tones](https://drive.google.com/uc?export=download&id=1xChUW5pjmDJeUEpZQDzJCmPCIY3e0-zj) / [7.1.2 test tones](https://drive.google.com/uc?export=download&id=1hXu8JrXOyoqhJGQsfLaX0R8-MhWqt9k-)  
 
 Dolby Atmos (DD+/Lossy): [5.1.2 trailer](https://cdn.heimkino-atmos.de/wp-content/uploads/2021/06/dolby-atmos_amaze.mp4) / [5.1.2 test tones](https://www.heimkino-atmos.de/wp-content/uploads/2021/06/dolby-test-tones_5_1_2.mp4) / [5.1.4 test tones](https://www.heimkino-atmos.de/wp-content/uploads/2021/06/dolby-test-tones_5_1_4.mp4) / [7.1.2 test tones](https://www.heimkino-atmos.de/wp-content/uploads/2021/06/dolby-test-tones_7_1_2.mp4) / [7.1.4 test tones](https://www.heimkino-atmos.de/wp-content/uploads/2021/06/dolby-test-tones_7_1_4.mp4)  
 
