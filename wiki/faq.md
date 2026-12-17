@@ -1,10 +1,10 @@
 ---
-date: 2026-11-24 00:00:00 -0700
+date: 2026-12-16 00:00:00 -0700
 ---
 
 # Frequently Asked Questions
 
-<div align="right"><em>Last updated on 2026-11-24</em></div><br>
+<div align="right"><em>Last updated on 2026-12-16</em></div><br>
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!--
@@ -353,21 +353,19 @@ Video/audio support for streaming services in general is limited on a traditiona
 
 Using Windows Store apps for some of these services may be better than using a web browser in terms of video/audio support. 
 
-For example, the Netflix Windows Store app does support 4k/1080p streaming and Dolby Digital/Dolby Digital Plus soundtracks. Browser-based solutions other than Microsoft Edge tend not to support DD/DD+ audio and some content will only be available in 720p.  
-The app/site still does not have remote control support, but you can try adding 3rd party [remote control](https://r-htpc.github.io/wiki/components#keyboardsremotesgamepads) support using the [Netflix Remote Controller](http://sticky-ux.com/apps/NetflixRemoteController/) or by using your mobile phone combined with a [Netflix remote](https://www.unifiedremote.com/remotes/all) in [Unified Remote](https://www.unifiedremote.com).  
-
 Support for the higher resolutions and audio is way more prevalent on pre-built media devices, so if you use a lot of these services, it's better NOT to use a PC. See our [media device](/wiki/faq#can-i-use-a-pre-built-media-device-for-my-htpc) section below for options.  
 
-In regards to internet bandwidth required, you should have 6 Mbps downstream to stream 1080p services. 25 Mbps for 4k.  
+The Netflix Windows Store app does support 4k/1080p streaming and Dolby Digital/Dolby Digital Plus soundtracks. Browser-based solutions other than Microsoft Edge tend not to support DD/DD+ audio and some content will only be available in 720p.  
+The app/site still does not have remote control support, but you can try adding 3rd party [remote control](https://r-htpc.github.io/wiki/components#keyboardsremotesgamepads) support <!-- using the [Netflix Remote Controller](http://sticky-ux.com/apps/NetflixRemoteController/) or by --> using your mobile phone combined with a [Netflix remote plugin](https://www.unifiedremote.com/remotes/all) in [Unified Remote](https://www.unifiedremote.com).  
 
 If you don't plan on using a [keyboard/mouse-like device](/wiki/components#keyboardsremotesgamepads), then streaming services on a PC will be **painful**. There are some good workarounds like [software](/wiki/components#keyboardsremotesgamepads) to emulate a mouse on game controllers/mobile, like [Unified Remote or Controller Companion](/wiki/components#keyboardsremotesgamepads) with an 8bitdo Ultimate 2c controller.  
 
-Other possible solutions are:  
-* Youtube: [VacuumTube](https://github.com/shy1132/VacuumTube) OR <code>"%PROGRAMFILES%\Google\Chrome\Application\chrome.exe" --kiosk --enable-extensions --user-agent=Xbox https://www.youtube.com/tv</code> OR [Leanback interface](https://redd.it/y5o7mi)
-* Netflix: <code>"%PROGRAMFILES%\Google\Chrome\Application\chrome.exe" --kiosk --enable-extensions https://www.netflix.com</code> + [Netflix Navigator](https://netflixnavigator.com) extension
+Other companion/alternative software solutions are:  
+* Desktop Launcher: [Flex Launcher](https://github.com/complexlogic/flex-launcher)
+* Youtube: [VacuumTube](https://github.com/shy1132/VacuumTube) ad-free app OR <code>"%PROGRAMFILES%\Google\Chrome\Application\chrome.exe" --kiosk --enable-extensions --user-agent=Xbox https://www.youtube.com/tv</code> OR [Leanback interface](https://redd.it/y5o7mi)
+* Netflix: <code>"%PROGRAMFILES%\Google\Chrome\Application\chrome.exe" --kiosk --enable-extensions https://www.netflix.com</code> + [Netflix Navigator](https://netflixnavigator.com) browser extension
 * Other services: Browser Kiosk mode (<code>"%PROGRAMFILES(X86)%\Microsoft\Edge\Application\msedge.exe" --kiosk --edge-kiosk-type=fullscreen</code>) + [TamperMonkey](https://www.tampermonkey.net/) extension + [Stream Assistant](https://github.com/CHJ85/Stream-Assistant) script
 * Keyboard Macros: [AutoHotKey](https://www.autohotkey.com)
-* Launcher: [Flex Launcher](https://github.com/complexlogic/flex-launcher)
 
 If those things aren't good enough for you, then you should buy a remote-based [media device](/wiki/faq#can-i-use-a-pre-built-media-device-for-my-htpc) from the next section instead.  
 
