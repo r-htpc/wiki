@@ -185,8 +185,8 @@ Intel Core 8th gen i3+ or AMD 3200+ G/U/H/HX APUs + HDCP 2.2+ implemented on HDM
 ### Specialized: Dolby Vision / HDR10+
 
 - *Local Content:* Vero V, Dune HD Box R Plus + CoreElec NG (8K: Ugoos AM8 Pro)
-- *Local Content+Streaming:* Vero V (local) + Apple TV 4K (streaming). If you must have only one box, [Dune-HD Box R 4K Plus](https://www.dune-hd.com/products/homatics-box-r-4k-plus) or Nvidia Shield Pro (no P7 FEL/HDR10+/YT HDR)
-- **No passthrough on a traditional/DiY HTPC**  
+- *Local Content+Streaming:* Vero V (local) + Onn 4k Plus w/ProjectIvy (streaming). If you must have only one box, [Xiaomi Box S 3/Fire Cube 2/Fire Cube 3/Dune-HD Box R 4K Plus](https://docs.google.com/spreadsheets/d/1Uyuw_1dADsRw7u1LGW6qTSZDLLNXWVK82gmHX7L6M3I/edit?gid=0#gid=0) CoreElec/Android dual-boot, Nvidia Shield Pro Android (no P7 FEL/HDR10+/YT HDR)
+- **No stable passthrough on a traditional/DiY HTPC**  
 
 <!-- Sub-Section -->
 
