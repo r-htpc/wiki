@@ -1,12 +1,12 @@
 ---
 description: Information on pre-builts and DiY builds to help you get started with a HTPC, media server, NAS, gaming or specialized setup
 keywords: [htpc build, diy htpc, mini pc, pre-builts, media server, emulation, madvr, hdr, all-in-one]
-date: 2026-12-18 13:00:00 -0700
+date: 2026-12-19 13:00:00 -0700
 ---
 
 # HTPC Builds - Pre-Built / DiY
 
-<div align="right"><em>Last updated on 2026-12-18</em></div><br>
+<div align="right"><em>Last updated on 2026-12-19</em></div><br>
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!--
