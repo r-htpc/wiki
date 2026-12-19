@@ -411,7 +411,7 @@ A comparable, similarly priced alternative is the [Streacom FC8 Alpha](https://w
 PART|BRAND/MODEL|PRICE|VENDOR|NOTES
 :--|:--|:--|:--|:--
 CASE	|	HD Plex H1 v3				|	$215	|	[HD Plex](https://hdplex.com/hdplex-h1-v3-fanless-computer-case.html)	|	no psu inc., 10.6" x 10.4" x 2.5"
-CPU	|	Ryzen 5500GT APU (65W)				|	$110	|	[pcpartpicker](https://pcpartpicker.com/products/cpu/#sort=price&k=33&F=79,96&g=430,489,418,419)		|	ALT: [Intel i3-12100](https://pcpartpicker.com/product/qrhFf7/intel-core-i3-12100-33-ghz-quad-core-processor-bx8071512100)
+CPU	|	Ryzen 5500GT APU (65W)				|	$110	|	[pcpartpicker](https://pcpartpicker.com/products/cpu/#sort=price&k=33&F=79,96&g=430,489,418,419)		|	ALT: [Intel i3-14100](https://pcpartpicker.com/product/qtBzK8/intel-core-i3-14100-35-ghz-quad-core-processor-bx8071514100)
 MOBO	|	ASRock B550M-ITX/ac	|	$130	|	[pcpartpicker](https://pcpartpicker.com/products/motherboard/#f=8&s=33&sort=price&page=1)	|	ALT: [ASRock B760M-ITX/D4](https://pcpartpicker.com/product/3xLFf7/asrock-b760m-itxd4-wifi-mini-itx-lga1700-motherboard-b760m-itxd4-wifi)
 MEM	|	Teamgroup DDR4-3200 2x8GB		|	$35	|	[pcpartpicker](https://pcpartpicker.com/product/2Bnypg/team-t-force-vulcan-z-16-gb-2-x-8-gb-ddr4-3200-cl16-memory-tlzgd416g3200hc16fdc01)		|	ALT: [pcpartpicker](https://pcpartpicker.com/products/memory/#xcx=0&sort=price&S=3000,8000&Z=16384002)
 STORAGE	|	WD Black SN7100 500 GB NVMe M.2 SSD	|	$45	|	[pcpartpicker](https://pcpartpicker.com/product/Gzn9TW/western-digital-wd_black-sn7100-500-gb-m2-2280-pcie-40-x4-nvme-solid-state-drive-wds500g4x0e-00cja0)		|	ALT: WD SN5000 1TB
@@ -451,7 +451,7 @@ If you can't afford to do a new build or only need reasonable upscaling, you can
 PART|BRAND/MODEL|PRICE|VENDOR|NOTES
 :--|:--|:--|:--|:--
 CASE|Silverstone ML07|$105|[amazon](https://www.amazon.com/SilverStone-Technology-Mini-ITX-Computer-ML07B/dp/B00K8CIZYS?th=1)|[specs](https://www.silverstonetek.com/en/product/info/computer-chassis/ML07/). ALT: Silverstone [GD09](https://www.silverstonetek.com/en/product/info/computer-chassis/GD09/)
-CPU|Intel i5-12400F, 65W|$140|[pcpartpicker](https://pcpartpicker.com/product/pQNxFT/intel-core-i5-12400f-25-ghz-6-core-processor-bx8071512400f)|ALT: Intel Core Ultra 5 225F
+CPU|Intel i5-14400F, 65W|$140|[pcpartpicker](https://pcpartpicker.com/product/QkP8TW/intel-core-i5-14400f-25-ghz-10-core-processor-bx8071514400f)|ALT: Intel Core Ultra 5 225F
 MOBO|ASRock B760M-ITX/D4|$150|[pcpartpicker](https://pcpartpicker.com/products/motherboard/#xcx=0&f=8&s=40&sort=price&mt=ddr4)|ALT: GD09/ML03: [MSI Pro B760M-A DDR4 MicroATX](https://pcpartpicker.com/product/VVqPxr/msi-pro-b760m-a-wifi-ddr4-micro-atx-lga1700-motherboard-pro-b760m-a-wifi-ddr4) ($140)
 MEM|Silicon Power Xpower 32GB 2x16GB DDR4-3200|$100|[pcpartpicker](https://pcpartpicker.com/products/memory/#xcx=0&ff=ddr4&S=3000,4066&Z=32768002&sort=price&page=1)|
 GPU|Nvidia GTX 1660 Ti/Super 6GB|$110|[ebay](https://www.ebay.com/sch/i.html?_nkw=1660+%28ti%2Csuper%29&_sacat=27386&_from=R40&_trksid=p2334524.m570.l1313&_fsrp=1&_odkw=%281660%2C1070%29&_osacat=27386&LH_BIN=1&_sop=15&LH_PrefLoc=2)|<= 330 mm. ALT: [Nvidia RTX 3050+](https://pcpartpicker.com/products/video-card/#xcx=0&sort=price&c=436,514,446,572,518,546,499,497,513,494,508,552,553,597) ($200+)
@@ -469,7 +469,7 @@ A build for ripping DVD/FHD Blu Ray and UHD Blu Ray discs. As such, it has space
 If you don't need the drive space and want something smaller, consider the Silverstone ML03/ML04 (16L) or In Win CE685 (12L).   
 Alternatively, if you want a different form factor or more HDD space look at Silverstone's GD06 (4)/GD07 (8)/GD08 (9).  
 
-This uses a modern 10-core CPU w/IGPU for very fast Handbrake transcoding performance. This is a high watt part and necessitates a good tower CPU cooler. If you go with one of the smaller/shorter cases, you can either lower the TDP on the CPU or switch to a i5-12400 w/stock cooler. The same applies if you're just ripping and not transcoding, as you don't need the processing power of the high watt part.  
+This uses a modern 10-core CPU w/IGPU for very fast Handbrake transcoding performance. This is a high watt part and necessitates a good tower CPU cooler. If you go with one of the smaller/shorter cases, you can either lower the TDP on the CPU or switch to a i5-14400 w/stock cooler. The same applies if you're just ripping and not transcoding, as you don't need the processing power of the high watt part.  
 
 Standard software for ripping is: [MakeMKV](https://www.makemkv.com) to rip a disc to a full quality file, and then [Handbrake](https://handbrake.fr) to optionally transcode it down for size and client compatibility. Check the [ripping section](/wiki/faq#how-can-i-rip-my-dvdblu-ray-discs-and-what-are-some-good-quality-settings-to-use) of our FAQ page for detailed instructions. Check the flashing guide on the [makemkv forum](https://forum.makemkv.com/forum/viewforum.php?f=16) for drive firmware, if you intend to do UHD ripping.   
 For automated ripping on disc insert, look at [Automatic Ripping Machine](https://github.com/automatic-ripping-machine/automatic-ripping-machine) (ARM), which is a front-end to makemkv/handbrake. Its setup on Linux is not for the faint of heart. 
@@ -480,7 +480,7 @@ If you can't afford to spend this much, buy a 2nd-hand pre-built and make some u
 PART|BRAND/MODEL|PRICE|VENDOR|NOTES
 :--|:--|:--|:--|:--
 CASE	|Silverstone TJ08B-E/PS07				|$135	|	[pcpartpicker](https://pcpartpicker.com/product/WcphP6/silverstone-case-tj08be)	| [specs](https://www.silverstonetek.com/en/product/info/computer-chassis/TJ08-E/). ALT: Silverstone ML03
-CPU		|Intel i5-12600K CPU, 125W				|$150	|	[pcpartpicker](https://pcpartpicker.com/product/BB4Ycf/intel-core-i5-12600k-37-ghz-6-core-processor-bx8071512600k)	|	ALT: i5-12400 ($135)
+CPU		|Intel i5-12600K CPU, 125W				|$150	|	[pcpartpicker](https://pcpartpicker.com/product/BB4Ycf/intel-core-i5-12600k-37-ghz-6-core-processor-bx8071512600k)	|	ALT: i5-14400 ($135)
 MOBO	|Gigabyte B760M Gaming Plus Wifi DDR4 MicroATX	|$140	|	[pcpartpicker](https://pcpartpicker.com/product/NMWJ7P/gigabyte-b760m-gaming-plus-wifi-ddr4-micro-atx-lga1700-motherboard-b760m-g-p-wifi-ddr4)	|	ALT: [Other uATX mobos](https://pcpartpicker.com/products/motherboard/#xcx=0&c=154,163,152,162&f=7&sort=price&mt=ddr4)
 MEM		|Teamgroup 16GB 2x8GB DDR4-3600			|$90	|	[pcpartpicker](https://pcpartpicker.com/products/memory/#ff=ddr4&sort=price&Z=16384002,32768002)	|	ALT: [Other DDR4 memory](https://pcpartpicker.com/products/memory/#ff=ddr4&sort=price&Z=16384002,32768002)
 STORAGE	|LG WH16NS40 UHD Blu-Ray Drive			|$70	|	[pcpartpicker](https://pcpartpicker.com/product/QZ6BD3/lg-optical-drive-wh16ns40)	|	ALT: ASUS BW-16D1HT ($100)
@@ -832,7 +832,7 @@ PART|BRAND/MODEL|PRICE|VENDOR|NOTES
 :--|:--|:--|:--|:--
 CASE		|Silverstone ML07				|$110		|[pcpartpicker](https://pcpartpicker.com/product/MtV48d/silverstone-case-ml07b)		|15" x 13.8" x 4.1" [specs](https://www.silverstonetek.com/en/product/info/computer-chassis/ML07/) ALT: Fractal Ridge
 MOBO		|Gigabyte H610I DDR4			|$125	|[pcpartpicker](https://pcpartpicker.com/products/motherboard/#xcx=0&s=40&f=8&sort=price&page=1)	| DDR4
-CPU			|Intel i5-12400F, 65W					|$110	|[pcpartpicker](https://pcpartpicker.com/product/pQNxFT/intel-core-i5-12400f-25-ghz-6-core-processor-bx8071512400f)	|ALT: Intel i5-14100F
+CPU			|Intel i5-14400F, 65W					|$110	|[pcpartpicker](https://pcpartpicker.com/product/QkP8TW/intel-core-i5-14400f-25-ghz-10-core-processor-bx8071514400f)	|ALT: Intel i5-14100F
 GPU			|Nvidia GTX 1660 Super (Used)		|$100	|[ebay](https://www.ebay.com/sch/i.html?_from=R40&_trksid=p2334524.m570.l1313&_nkw=gtx+1660+super&_sacat=0&LH_TitleDesc=0&rt=nc&_odkw=rtx+2060&_osacat=0&LH_BIN=1&_sop=15)	|ALT: RTX 3050 8GB (Used:$150/New:$200). 1440p: GTX 1070 (Used:$100)
 MEM			|Corsair Vengeance 16GB 2x8GB DDR4-3000	|$40		|[pcpartpicker](https://pcpartpicker.com/products/memory/#xcx=0&ff=ddr4&Z=16384002,32768002&S=2933,8400&sort=price&page=1)	|
 STORAGE		|WD Black SN5000 500GB NVMe M.2 SSD TLC	|$45		|[pcpartpicker](https://pcpartpicker.com/product/Pb3NnQ/western-digital-wd-blue-sn5000-500-gb-m2-2280-pcie-40-x4-nvme-solid-state-drive-wds500g4b0e)	|ALT: [1TB M.2 SSD](https://pcpartpicker.com/product/YVytt6/western-digital-1-tb-m2-2280-nvme-solid-state-drive-wds100t3x0e) ($70)
@@ -851,7 +851,7 @@ PART|BRAND/MODEL|PRICE|VENDOR|NOTES
 :--|:--|:--|:--|:--
 CASE|Fractal Design Node 304|$100|[newegg](https://www.newegg.com/black-fractal-design-node-304-mini-itx-tower/p/N82E16811352027)|ITX, 14.7"x9.8"x8.3" ALT: Thermaltake Core V1 ($51)
 MOBO		|Asrock B760M-ITX/D4				|$150	|[pcpartpicker](https://pcpartpicker.com/products/motherboard/#xcx=0&s=40&f=8&sort=price&page=1)		|DDR4. ALT: ASRock B550M-ITX/ac ($135)
-CPU			|Intel i5-12400F								|$120	|[pcpartpicker](https://pcpartpicker.com/product/pQNxFT/intel-core-i5-12400f-25-ghz-6-core-processor-bx8071512400f)		|ALT: AMD Ryzen 5600x
+CPU			|Intel i5-14400F								|$120	|[pcpartpicker](https://pcpartpicker.com/product/QkP8TW/intel-core-i5-14400f-25-ghz-10-core-processor-bx8071514400f)		|ALT: AMD Ryzen 5600x
 GPU			|Nvidia RTX 2060				|$160	|[ebay](https://www.ebay.com/sch/i.html?_from=R40&_nkw=rtx+2060&_sacat=0&_sop=15&rt=nc&LH_BIN=1)		|ALT: AMD RX 6600 / RTX 5050
 MEM			|G.Skill Ripjaws V 16GB 2x8GB DDR4-3600 CL18				|$40		|[pcpartpicker](https://pcpartpicker.com/product/n6RgXL/gskill-ripjaws-v-16-gb-2-x-8-gb-ddr4-3600-memory-f4-3600c18d-16gvk)		|ALT: Corsair Vengeance LPX 2x8GB DDR4-3600
 STORAGE		|WD SN7100 1TB NVMe M.2 SSD TLC			|$70	| [pcpartpicker](https://pcpartpicker.com/product/MYP8TW/western-digital-wd_black-sn7100-1-tb-m2-2280-pcie-40-x4-nvme-solid-state-drive-wds100t4x0e-00cja0)		|
