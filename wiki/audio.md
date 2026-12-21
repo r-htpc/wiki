@@ -1,11 +1,11 @@
 ---
 description: Information on the best ways to connect your HTPC to a sound system and/or display, configuring the software, along with information on audio concepts, formats and interfaces. (PCM 5.1 Gaming audio, DD/DTS/DTS-HD/TrueHD/Atmos/Bitstreaming)
-date: 2026-12-14 00:00:00 -0700
+date: 2026-12-20 00:00:00 -0700
 ---
 
 # Audio Setup Guide
 
-<div align="right"><em>Last updated on 2026-12-14</em></div><br>
+<div align="right"><em>Last updated on 2026-12-20</em></div><br>
 
 ## Technologies
 
@@ -368,6 +368,12 @@ To do this in Linux:
  - Change Channel Mode/Mappings to your speaker configuration, e.g. 6 for a 5.1 sound system.
  - Make sure the device's master/speaker/relevant channels (S/PDIF for HDMI/Optical) are un-muted (set to 00 and not MM)
  - Optionally, run `pavucontrol`. *HDMI/Displayport/S/PDIF*: Set Configuration->Profile to Digital Surround (5.1/7.1) or Digital Stereo (2.0). Output Devices-> Disable \<audio codecs\> you want to decode and not bitstream. Set Port to HDMI/Displayport/S/PDIF. *Analog*: Set Configuration->Profile to Analog. Set port to Speakers.
+
+To do this in macOS:
+ - Run the Systems Settings/Preferences app. Go to Accessibility -> Audio. Disable "Play stereo audio as mono"
+ - Run the Audio MIDI Setup app
+ - Select your \<your_audio_device\> and click "Configure Speakers"
+ - Select your speaker configuration. Click Apply. Test each speaker. Click Done
 
 **If you're trying to configure more than Stereo but the option isn't available or channels aren't being represented, it's usually because:**
  - Your setup is limited by hardware (audio interfaces, sound system support, display passthrough mis-configuration). Double-check that all the connected equipment and interfaces support PCM in the channel config you want. For instance, don't use an Optical or regular ARC audio interface that only supports PCM 2.0 as per above and try to configure PCM 5.1 surround; if you need must use these interfaces, re-encode [your media](/wiki/audio#my-sound-system-only-supports-decoding-dolby-digital-but-i-want-to-play-content-with-varying-formats-how-do-i-re-encode-it-all-to-dolby-digital) or [game audio](/wiki/audio#how-do-i-configure-my-htpc-to-output-sound-for-games-to-my-sound-system) to a bitstreamable codec, like Dolby Digital Live with a supported sound card or APO Driver. 
